@@ -1,6 +1,25 @@
 # To do
 
-## newest (22 November 2026)
+##### 2026 Dec 02 (Wed)
+
+Should we also consider heterogeneity-motivated incidence functions? 
+
+JD thinks we should start with density-based incidence functions β(N) SI/N, where β(N) is discussed on the pages below.
+
+We want to move towards spending less time talking about analytical approximations, and more time exploring parameter space. Analytical approximations might or might not be an effective way of doing that.
+
+YZ to make a new repo and share. We will go through and wordsmith (discussing meso-scale changes by email), with Todd starting next week, and passing to David, Jonathan, Ben, Yuyang.
+
+Submit by 30 January
+
+[Parsons and Gandon branching](https://doi.org/10.1098/rsif.2025.0060)
+* Augmented ODEs for burnout probabilities!
+
+Parameters: R0; ρ, θ (replenishment); K.
+Landscape: a, S
+New: h (and maybe need to explore three categories)
+
+## 22 November 2026
 
 * finish the burnout-extension paper! finalize the version for YZ's thesis, then work on any changes we want for submission (motivation from plague virulence problems, wordsmithing, anything required for journal formats). Bull Math Biol? 
 * **incidence functions**:
@@ -18,7 +37,7 @@ approach.](https://github.com/dushoff/notebook/blob/master/incidence.R)
 * Note (from King et al 2009 _Am Nat_): Keeling (2000) examined the mathematical underpinnings of the invasion-persistence trade-off in infinite metapopulations. He showed that, in competition between a highly transmissible but extinction-prone strain and a strain that is less prone to extinction but is also less transmissible, evolution may favor either strain, depending on within-patch relative competitive ability, patch-level relative extinction rate, and degree of stochasticity (itself related to patch size).  (The citation is: Keeling, M. 2000. Evolutionary trade-offs at two time-scales: competition versus persistence. Proceedings of the Royal Society B: Biological Sciences 267:385–391.)
 * investigation of Keeling-Gilligan parameters, model structures is here: https://github.com/bbolker/plague_kg_comp
 
-## newer (3 November 2026)
+## 3 November 2026
 
 * getting invasion of high-R0 resident by low-R0 invader is hard, in the ranges where the resident can persist at intermediate metapopulation occupancy: consider a 'transition' run, where we adapt $K$ and $\alpha$ logistically from high values (early-pandemic) to low values (late-pandemic), with a constant mutational input/immigration of lower-R0 strains; can we get a high- to low-R0 strain emergence/transition in this way?
    * e.g. four-parameter logistic: `alpha = alpha_high + (alpha_high-alpha_low)*(1+exp(-(t-t_center)/scale))`: `alpha_high` is starting value, `alpha_low` is ending value, `t_center` is the middle of the transition, `scale` (years) determines the speed of the transition.  Similarly for `K`.
